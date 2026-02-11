@@ -22,7 +22,8 @@ Key Features & Innovations
 4. Pearson Correlation Coefficient (PCC) LossFor the STS-B task, we transition from standard MSE to a PCC-based loss function. This directly optimizes the model for the evaluation metric, encouraging the model to maintain a consistent linear correlation between predicted and ground-truth similarity scores.
 
 
-🛠 Methodology & Model ArchitectureThe architecture consists of a Shared BERT Encoder with task-specific heads.Encoder: bert-base-uncasedHeads: Linear layers for classification (SST, QQP) and a regression head for similarity (STS).Optimization: Simultaneous multitask updates using the dynamic scheduler.
+🛠 Methodology & Model Architecture
+The architecture consists of a Shared BERT Encoder with task-specific heads.Encoder: bert-base-uncasedHeads: Linear layers for classification (SST, QQP) and a regression head for similarity (STS).Optimization: Simultaneous multitask updates using the dynamic scheduler.
 
 📚 References & Inspiration
 
